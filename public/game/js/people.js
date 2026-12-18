@@ -319,8 +319,9 @@ class Bartender extends Staff {
     let tx = 0, tz = 0;
     if (vx !== 0 || vz !== 0) {
       const len = sqrt(vx * vx + vz * vz);
-      tx = (vx / len) * this.speed;
-      tz = (vz / len) * this.speed;
+      const sprint = keyIsDown(16) ? 1.8 : 1;   // hold Shift to sprint
+      tx = (vx / len) * this.speed * sprint;
+      tz = (vz / len) * this.speed * sprint;
     }
     const ease = min(1, dt * 14);
     this.velX = lerp(this.velX, tx, ease);
