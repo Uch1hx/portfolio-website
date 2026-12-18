@@ -161,8 +161,8 @@ function Work() {
               <a className="link-more" href="https://github.com/Uch1hx/sacda-archive-automation">
                 View on GitHub <span aria-hidden>›</span>
               </a>{' '}
-              <a className="link-more" href="https://sacda.ca">
-                The archive itself <span aria-hidden>›</span>
+              <a className="link-more" href="https://www.ufv.ca/sasi/research/research-students/">
+                Listed on UFV's SASI page <span aria-hidden>›</span>
               </a>
             </>
           }
