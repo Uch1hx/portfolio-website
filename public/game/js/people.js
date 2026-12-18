@@ -263,7 +263,7 @@ class Staff extends Person {
 // makes him walk over there on his own and use it once he arrives.
 class Bartender extends Staff {
   constructor(x, z) {
-    super('You', 'bartender', x, z, 230);
+    super('You', 'bartender', x, z, 185);
     this.holding = null;            // drink or plate in his right hand
     // timed action (pouring, washing, chopping)
     this.action = ACT_NONE;
@@ -322,7 +322,7 @@ class Bartender extends Staff {
       tx = (vx / len) * this.speed;
       tz = (vz / len) * this.speed;
     }
-    const ease = min(1, dt * 10);
+    const ease = min(1, dt * 14);
     this.velX = lerp(this.velX, tx, ease);
     this.velZ = lerp(this.velZ, tz, ease);
     if (abs(this.velX) < 1) this.velX = 0;
