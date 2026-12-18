@@ -158,10 +158,10 @@ function Work() {
           artBox="0 0 300 110"
           link={
             <>
-              <a className="link-more" href="https://github.com/Uch1hx/sacda-archive-automation">
+              <a className="link-more" href="https://github.com/Uch1hx/sacda-archive-automation" target="_blank" rel="noreferrer">
                 View on GitHub <span aria-hidden>›</span>
               </a>{' '}
-              <a className="link-more" href="https://www.ufv.ca/sasi/research/research-students/#:~:text=Balraj%20Singh">
+              <a className="link-more" href="https://www.ufv.ca/sasi/research/research-students/#:~:text=Balraj%20Singh" target="_blank" rel="noreferrer">
                 Listed on UFV's SASI page <span aria-hidden>›</span>
               </a>
             </>
@@ -288,8 +288,8 @@ function Contact() {
         <a className="btn" href={`mailto:${EMAIL}`}>{EMAIL}</a>
       </div>
       <div className="contact-links">
-        <a className="link-more" href={GITHUB}>GitHub <span aria-hidden>›</span></a>
-        <a className="link-more" href={LINKEDIN}>LinkedIn <span aria-hidden>›</span></a>
+        <a className="link-more" href={GITHUB} target="_blank" rel="noreferrer">GitHub <span aria-hidden>›</span></a>
+        <a className="link-more" href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn <span aria-hidden>›</span></a>
       </div>
     </section>
   );
