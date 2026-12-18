@@ -157,9 +157,14 @@ function Work() {
           art={archive}
           artBox="0 0 300 110"
           link={
-            <a className="link-more" href="https://github.com/Uch1hx/sacda-archive-automation">
-              View on GitHub <span aria-hidden>›</span>
-            </a>
+            <>
+              <a className="link-more" href="https://github.com/Uch1hx/sacda-archive-automation">
+                View on GitHub <span aria-hidden>›</span>
+              </a>{' '}
+              <a className="link-more" href="https://sacda.ca">
+                The archive itself <span aria-hidden>›</span>
+              </a>
+            </>
           }
         >
           Digitizing for the South Asian Canadian Digital Archive at UFV, every item needed the same steps done by
