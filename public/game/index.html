@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Last Call - Balraj Singh</title>
+<meta name="claude:search" content="Last Call, a 3D bartending game playable in the browser. You run a bar shift: take orders, pour drinks, run food, wash glasses and keep guests from leaving angry. Built in Processing for a computer graphics course and ported to p5.js.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #120e10; }
+  canvas { display: block; }
+  #ui { position: fixed; left: 0; top: 0; pointer-events: none; }
+  #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #ffb4dc; font: 600 20px system-ui, sans-serif; letter-spacing: .08em; }
+</style>
+</head>
+<body>
+<div id="loading">LAST CALL · setting up the bar…</div>
+<!-- Last Call - COMP 360 Team Project (solo), Fall 2026 - Balraj Singh
+     Originally written in Processing 4 (Java mode, P3D). This is the same game ported to p5.js. -->
+<script src="p5.min.js"></script>
+<script src="js/helpers.js"></script>
+<script src="js/people.js"></script>
+<script src="js/tasks.js"></script>
+<script src="js/station.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/report.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
